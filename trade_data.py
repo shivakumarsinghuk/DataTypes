@@ -33,6 +33,8 @@ class order_info:
     price: float = 0.0
     status: str = ""
     variety: str = ""
+    filled_quantity: int = 0
+    average_price: float = 0.0
 
 @dataclass
 class order_data:
@@ -42,6 +44,8 @@ class order_data:
     quantity: int = 0
     trans_type: str = ""
     order_no: str = ""
+    filled_quantity: int = 0
+    average_price: float = 0.0
 
 @dataclass
 class logic_data:
